@@ -1,0 +1,41 @@
+﻿INSOLVENZAKTEN - Kurzanleitung
+================================
+Stand: 08.12.2026
+
+STARTEN
+  1. Die ZIP-Datei entpacken (Rechtsklick - "Alle extrahieren"), am besten nach
+     Dokumente oder auf den Desktop. Nicht direkt aus der ZIP-Datei starten.
+  2. Im entpackten Ordner "Insolvenzakten starten.bat" doppelklicken.
+  3. Der Browser oeffnet sich mit dem Programm. Das schwarze Fenster offen lassen -
+     wird es geschlossen, ist das Programm beendet.
+
+  Beim ersten Start fragt Windows eventuell nach ("Der Computer wurde durch
+  Windows geschuetzt"): auf "Weitere Informationen" und dann "Trotzdem ausfuehren"
+  klicken. Das liegt daran, dass die Datei aus dem Internet geladen wurde.
+
+IHRE DATEN
+  Alles bleibt auf diesem Rechner. Jede Akte wird automatisch gespeichert, einen
+  Speichern-Knopf gibt es nicht.
+    daten\akten      die Akten (eine Datei je Akte)
+    daten\belege     eingelesene Glaeubigerschreiben
+    daten\unterlagen Unterlagen der Mandanten
+    ausgabe          die erzeugten PDF-Dateien
+  Datensicherung: den Ordner "daten" kopieren.
+  Neue Programmfassung einspielen: neuen Ordner entpacken und den alten Ordner
+  "daten" (und bei Bedarf "ausgabe") hineinkopieren.
+
+VORAUSSETZUNGEN
+  Windows 10 oder 11 (64 Bit). Es muss nichts installiert werden.
+  Zum Lesen von Scans und Fotos nutzt das Programm die Texterkennung von Windows
+  in deutscher Sprache; sie ist auf einem deutschen Windows vorhanden.
+
+INTERNET
+  Das Programm laeuft nur auf diesem Rechner und uebertraegt nichts ins Internet.
+  Ausnahme: die freiwillige KI-Unterstuetzung, wenn Sie unter "Einstellungen"
+  einen eigenen Schluessel eintragen und sie einschalten.
+  Beim Hochladen per Handy (QR-Code) fragt die Windows-Firewall einmal nach, ob
+  das Programm im eigenen Netzwerk erreichbar sein darf.
+
+Enthaltene Software Dritter: Python (PSF-Lizenz, siehe python\LICENSE.txt),
+PyMuPDF (AGPL oder kaeufliche Lizenz von Artifex) und weitere, siehe die
+Lizenzangaben in python\Lib\site-packages und bibliothek.
