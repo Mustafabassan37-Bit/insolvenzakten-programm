@@ -1,6 +1,6 @@
 ﻿INSOLVENZAKTEN - Kurzanleitung
 ================================
-Stand: 08.12.2026
+Stand: 09.12.2026
 
 STARTEN
   1. Die ZIP-Datei entpacken (Rechtsklick - "Alle extrahieren"), am besten nach
@@ -26,8 +26,9 @@ IHRE DATEN
 
 VORAUSSETZUNGEN
   Windows 10 oder 11 (64 Bit). Es muss nichts installiert werden.
-  Zum Lesen von Scans und Fotos nutzt das Programm die Texterkennung von Windows
-  in deutscher Sprache; sie ist auf einem deutschen Windows vorhanden.
+  Scans und Fotos liest die mitgelieferte Texterkennung (Ordner "texterkennung"),
+  vollstaendig auf diesem Rechner. Ausweise und Unterlagen liest die Texterkennung
+  von Windows in deutscher Sprache; sie ist auf einem deutschen Windows vorhanden.
 
 INTERNET
   Das Programm laeuft nur auf diesem Rechner und uebertraegt nichts ins Internet.
@@ -38,4 +39,6 @@ INTERNET
 
 Enthaltene Software Dritter: Python (PSF-Lizenz, siehe python\LICENSE.txt),
 PyMuPDF (AGPL oder kaeufliche Lizenz von Artifex) und weitere, siehe die
-Lizenzangaben in python\Lib\site-packages und bibliothek.
+Lizenzangaben in python\Lib\site-packages, bibliothek und texterkennung
+(dort u. a. RapidOCR mit den PP-OCR-Lesemodellen, ONNX Runtime, OpenCV, NumPy).
+Postleitzahlenverzeichnis: GeoNames (www.geonames.org), Lizenz CC BY 4.0.
