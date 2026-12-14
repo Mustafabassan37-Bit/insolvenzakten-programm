@@ -1,6 +1,6 @@
 ﻿INSOLVENZAKTEN - Kurzanleitung
 ================================
-Stand: 09.12.2026
+Stand: 14.12.2026
 
 STARTEN
   1. Die ZIP-Datei entpacken (Rechtsklick - "Alle extrahieren"), am besten nach
@@ -32,8 +32,12 @@ VORAUSSETZUNGEN
 
 INTERNET
   Das Programm laeuft nur auf diesem Rechner und uebertraegt nichts ins Internet.
-  Ausnahme: die freiwillige KI-Unterstuetzung, wenn Sie unter "Einstellungen"
-  einen eigenen Schluessel eintragen und sie einschalten.
+  Zwei Ausnahmen:
+  - Zustaendiges Gericht: Postleitzahl und Wohnort des Antragstellers werden beim
+    Gerichtsverzeichnis der Justiz (justizadressen.nrw.de) abgefragt - ohne Namen.
+    Ohne Internet bleibt das Gericht leer und wird von Hand eingetragen.
+  - Die freiwillige KI-Unterstuetzung, wenn Sie unter "Einstellungen" einen
+    eigenen Schluessel eintragen und sie einschalten.
   Beim Hochladen per Handy (QR-Code) fragt die Windows-Firewall einmal nach, ob
   das Programm im eigenen Netzwerk erreichbar sein darf.
 
