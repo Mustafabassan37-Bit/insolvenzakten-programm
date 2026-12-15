@@ -1,6 +1,6 @@
 ﻿INSOLVENZAKTEN - Kurzanleitung
 ================================
-Stand: 14.12.2026
+Stand: 15.12.2026
 
 STARTEN
   1. Die ZIP-Datei entpacken (Rechtsklick - "Alle extrahieren"), am besten nach
