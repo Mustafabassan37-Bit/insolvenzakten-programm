@@ -1,6 +1,6 @@
 ﻿INSOLVENZAKTEN - Kurzanleitung
 ================================
-Stand: 15.12.2026
+Stand: 27.12.2026
 
 STARTEN
   1. Die ZIP-Datei entpacken (Rechtsklick - "Alle extrahieren"), am besten nach
@@ -32,14 +32,32 @@ VORAUSSETZUNGEN
 
 INTERNET
   Das Programm laeuft nur auf diesem Rechner und uebertraegt nichts ins Internet.
-  Zwei Ausnahmen:
+  Drei Ausnahmen:
   - Zustaendiges Gericht: Postleitzahl und Wohnort des Antragstellers werden beim
     Gerichtsverzeichnis der Justiz (justizadressen.nrw.de) abgefragt - ohne Namen.
     Ohne Internet bleibt das Gericht leer und wird von Hand eingetragen.
   - Die freiwillige KI-Unterstuetzung, wenn Sie unter "Einstellungen" einen
     eigenen Schluessel eintragen und sie einschalten.
+  - Posteingang pruefen, wenn Sie unter "Einstellungen" Ihr Postfach eintragen: Das
+    Programm sucht dort nach Antworten der Glaeubiger - auf Knopfdruck und einmal am
+    Tag von selbst, wenn Sie in einer Akte die Anschreiben oeffnen. Es liest nur und
+    veraendert im Postfach nichts.
   Beim Hochladen per Handy (QR-Code) fragt die Windows-Firewall einmal nach, ob
   das Programm im eigenen Netzwerk erreichbar sein darf.
+
+E-MAIL
+  Das Programm verschickt selbst keine E-Mails. Es legt fertige Entwuerfe an
+  (Dateien mit der Endung .eml, das Schreiben haengt als PDF an). Den Entwurf im
+  Mailprogramm oeffnen, pruefen und von dort absenden.
+
+AMTLICHE VORDRUCKE IN DIESER FASSUNG
+  Verbraucherinsolvenz (Privatinsolvenz)          Fassung 1/2021
+  Regelinsolvenz, natuerliche Person (InsO 10)    Stand 11/2026
+  GmbH, UG und andere (InsO 12)                   Stand 11/2026
+  Restschuldbefreiung (InsO 2)                    Stand 1/2021
+  Erklaerung ueber die Verhaeltnisse              Fassung 2026
+  Vor der Unterschrift bitte jede Seite lesen. Unterschriften und die Nummern der
+  Belege werden von Hand eingetragen.
 
 Enthaltene Software Dritter: Python (PSF-Lizenz, siehe python\LICENSE.txt),
 PyMuPDF (AGPL oder kaeufliche Lizenz von Artifex) und weitere, siehe die
